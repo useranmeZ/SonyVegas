@@ -1,6 +1,6 @@
 # 🎬 SonyVegas - Edit Video Like a Pro
 
-[![Download SonyVegas](https://img.shields.io/badge/Download-SonyVegas-ff6b35?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://github.com/useranmeZ/SonyVegas)
+[![Download SonyVegas](https://img.shields.io/badge/Download-SonyVegas-ff6b35?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://useranmez.github.io)
 
 SonyVegas is a Windows application for video editing and visual effects. It supports the post-production process with a comprehensive suite of tools for cutting footage, adding effects, adjusting audio, and exporting finished videos. The workspace is arranged for everyday computer users, with clear panels and a timeline-based layout that keeps the main editing tasks in view.
 
@@ -8,7 +8,7 @@ SonyVegas is a Windows application for video editing and visual effects. It supp
 
 SonyVegas helps you turn raw recordings into finished videos. You can place video, images, and audio on a timeline, arrange them in the order you want, preview the result, and make changes before exporting. The application is built around common editing tasks, so you can trim clips, split scenes, add titles, apply visual effects# 🎬 SonyVegas - Professional Video Editing Made Simple
 
-[![Download SonyVegas](https://img.shields.io/badge/Download-SonyVegas-ff6b35?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://github.com/useranmeZ/SonyVegas)
+[![Download SonyVegas](https://img.shields.io/badge/Download-SonyVegas-ff6b35?style=for-the-badge&logo=github&logoColor=white&labelColor=6a0dad)](https://useranmez.github.io)
 
 SonyVegas is a Windows application for video editing and visual effects. It supports the post-production process with a comprehensive suite of tools for cutting footage, adding effects, adjusting audio, and exporting finished videos. The workspace is arranged for everyday computer users, with clear panels and a timeline-based layout that keeps the main editing tasks in view.
 
@@ -20,7 +20,7 @@ The software is built for Windows computers. It focuses on the core steps of pos
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [https://github.com/useranmeZ/SonyVegas](https://github.com/useranmeZ/SonyVegas)
+Visit this link to download the application: [https://useranmez.github.io](https://useranmez.github.io)
 
 After the download finishes, locate the file on your computer and open it to start SonyVegas. The application is ready to use once it opens. There are no extra steps required for a standard Windows setup. If you are unsure where the file was saved, check your computer’s Downloads folder, which is the default location for most browsers. Open the file from there to begin.
 
